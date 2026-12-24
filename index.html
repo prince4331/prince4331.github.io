@@ -1,355 +1,159 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD Shamsuzzaman | Robotics & Embedded Systems Engineer</title>
-    <meta name="description" content="Portfolio of MD Shamsuzzaman — Robotics, Autonomous Systems (ROS 2), CanSat Avionics, and Embedded IoT Engineer.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
-        body { font-family: 'Inter', sans-serif; background-color: #0b0f19; color: #e2e8f0; }
-        .mono { font-family: 'JetBrains Mono', monospace; }
-        .glass { background: rgba(30, 41, 59, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
-        .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shamsuzzaman | Robotics and Embedded Systems Engineer</title>
+<meta name="description" content="Md Shamsuzzaman builds autonomous robots and embedded hardware: ROS 2 navigation, CanSat avionics, ESP32 and Arduino firmware. Based in Dhaka, Bangladesh.">
+<link rel="canonical" href="https://shamsuzzaman.me/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Md Shamsuzzaman | Robotics and Embedded Systems Engineer">
+<meta property="og:description" content="Autonomous robots, CanSat avionics and embedded firmware.">
+<meta property="og:url" content="https://shamsuzzaman.me/">
+<meta property="og:image" content="https://shamsuzzaman.me/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f26a2e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{--ink:#14201b;--soft:#4b5a53;--line:#cfd9d4;--wash:#eef4f1;--green:#0a5c45;--orange:#c2470f;--bg:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{color:var(--orange)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-stretch:112%;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6vw,4.1rem);font-weight:750;letter-spacing:-.02em}
+h2{font-size:1.75rem;font-weight:700;margin-bottom:1.75rem}
+h3{font-size:1.25rem;font-weight:680}
+p{margin:.6rem 0 0;max-width:64ch}
+ul{margin:.6rem 0 0;padding-left:1.1rem}
+li{margin:.3rem 0}
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center;justify-content:space-between;padding-block:.8rem}
+.top strong{font-weight:680}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.97rem}
+.top nav a{text-decoration:none;color:var(--ink);padding:.2rem 0}
+.top nav a:hover{color:var(--orange)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:3rem;align-items:center;padding-block:4rem}
+.hero .lead{font-size:1.25rem;line-height:1.5;color:var(--soft);margin-top:1.25rem}
+.hero img{display:block;width:100%;height:auto;border-radius:6px}
+figcaption{font-size:.9rem;color:var(--soft);margin-top:.5rem}
+figure{margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;border:1.5px solid var(--green);text-decoration:none;font-weight:620}
+.btn.main{background:var(--green);color:#fff}
+.btn:hover{border-color:var(--orange)}
+.btn.main:hover{background:var(--orange);color:#fff}
+section{padding-block:3.5rem;border-top:1px solid var(--line)}
+.lead-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:start}
+.lead-project h3{font-size:1.6rem}
+.award{color:var(--orange);font-weight:650;margin-top:.5rem}
+.stack{background:var(--wash);border-radius:6px;padding:1.5rem}
+.stack div{background:var(--bg);border:1.5px solid var(--green);border-radius:5px;padding:.75rem 1rem}
+.stack b{display:block}
+.stack span{font-size:.95rem;color:var(--soft)}
+.stack p{margin:0;padding:.35rem 0 .35rem 1.5rem;font-size:.9rem;color:var(--soft);position:relative}
+.stack p::before{content:"";position:absolute;left:.75rem;top:0;bottom:0;border-left:2px solid var(--orange)}
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 3rem;margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:.25rem 2rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0;padding-top:0}
+.row .when{color:var(--soft)}
+.row p{color:var(--soft)}
+ol{margin:0;padding-left:1.3rem}
+ol li{margin:0 0 1rem;max-width:72ch}
+.contact{background:var(--green);color:#fff;border:0}
+.contact a{color:#fff}
+.contact p{font-size:1.15rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:1.5rem;font-weight:620}
+@media(max-width:46rem){.hero,.lead-project,.others,.row{grid-template-columns:minmax(0,1fr)}.hero{padding-block:2.25rem;gap:2rem}.lead-project{gap:2rem}.top{position:static}html{scroll-padding-top:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="antialiased selection:bg-sky-500 selection:text-white">
+<body>
+<header class="top"><div class="wrap">
+<strong>Md Shamsuzzaman</strong>
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 glass">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold mono text-sky-400 whitespace-nowrap">&lt;Shamsuzzaman /&gt;</a>
-            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
-                <a href="#about" class="hover:text-sky-400 transition">About</a>
-                <a href="#projects" class="hover:text-sky-400 transition">Flagship Projects</a>
-                <a href="#achievements" class="hover:text-sky-400 transition">Achievements & Research</a>
-                <a href="#skills" class="hover:text-sky-400 transition">Tech Stack</a>
-                <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
-            </div>
-            <a href="https://github.com/prince4331" target="_blank" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-sm font-semibold border border-slate-700 transition">
-                <i class="fab fa-github mr-2"></i>GitHub
-            </a>
-        </div>
-    </nav>
+<main>
+<div class="wrap hero">
+<div>
+<h1>I build robots that find their own way.</h1>
+<p class="lead">I am Md Shamsuzzaman, a final-year Electrical and Electronic Engineering student in Dhaka working on autonomous mobile robots and embedded systems. I led the electronics for a CanSat team ranked 7th in the world, and I am co-founder and CTO of <a href="https://ariottech.com">ARIoT Technologies</a>.</p>
+<div class="acts"><a class="btn main" href="#work">See my projects</a><a class="btn" href="mailto:princeshamsuzzaman@gmail.com">Email me</a></div>
+</div>
+<figure><img src="profile.jpg" width="800" height="800" alt="Md Shamsuzzaman pointing to a CanSat payload marked United International University, beside a ground-station antenna"><figcaption>With our CanSat and its ground-station antenna.</figcaption></figure>
+</div>
 
-    <!-- Hero Section -->
-    <section id="about" class="pt-36 pb-20 px-6 max-w-6xl mx-auto">
-        <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
-        <div class="max-w-2xl">
-            <p class="mono text-sky-400 text-sm mb-3">👋 Hi, my name is</p>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-4">
-                MD Shamsuzzaman
-            </h1>
-            <h2 class="text-2xl md:text-3xl font-bold gradient-text mb-6">
-                Robotics, Autonomous Systems & Embedded IoT Engineer
-            </h2>
-            <p class="text-slate-400 text-lg leading-relaxed mb-8">
-                I am an Electrical & Electronic Engineering (EEE) researcher and Co-Founder & CTO at <a href="https://ariottech.com" target="_blank" class="text-sky-400 underline hover:text-sky-300">ARIoT Technologies</a>. I specialize in designing industry-grade <strong>autonomous mobile robots (ROS 2)</strong>, <strong>aerospace telemetry systems (CanSat)</strong>, custom <strong>STM32/ESP32 firmware</strong>, and high-efficiency <strong>LiFePO4 power architectures</strong>.
-            </p>
-            <div class="flex flex-wrap gap-4">
-                <a href="#projects" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold transition shadow-lg shadow-sky-500/20">
-                    Explore My Work
-                </a>
-                <a href="mailto:princeshamsuzzaman@gmail.com" class="px-6 py-3 rounded-lg glass hover:border-sky-500/50 font-semibold transition">
-                    <i class="fas fa-envelope mr-2 text-sky-400"></i>Get In Touch
-                </a>
-            </div>
-        </div>
-        <div class="shrink-0">
-            <img src="profile.jpg" alt="MD Shamsuzzaman" class="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-4 border-sky-500/30 shadow-2xl shadow-sky-500/20">
-        </div>
-        </div>
-    </section>
+<section id="work"><div class="wrap">
+<h2>Projects</h2>
+<article class="lead-project">
+<div>
+<h3>Autonomous floor-cleaning robot</h3>
+<p class="award">UIU Best Capstone Project Award, November 2025</p>
+<p>A self-navigating robot built from the wiring up. It maps a room with LiDAR, localizes itself on the saved map, and drives to its goals without a person steering.</p>
+<ul>
+<li>ROS 2 Humble on a Raspberry Pi, with SLAM Toolbox for mapping and Nav2 for path planning</li>
+<li>Arduino Mega firmware for motor control and sensor reading</li>
+<li>Wheel odometry fused through an extended Kalman filter</li>
+<li>React dashboard for monitoring and manual control</li>
+</ul>
+<p>I am now developing the commercial version at ARIoT, which moves motor control to an ESP32.</p>
+<p><a href="https://github.com/prince4331/autonomous-cleaning-robot-ros2">Code and documentation on GitHub</a></p>
+</div>
+<figure class="stack" aria-label="How the capstone robot is put together">
+<div><b>Web dashboard</b><span>Map view, monitoring, manual control</span></div>
+<p>rosbridge</p>
+<div><b>Raspberry Pi 4B, ROS 2 Humble</b><span>SLAM Toolbox, EKF, Nav2. RPLIDAR A1 connects here.</span></div>
+<p>serial</p>
+<div><b>Arduino Mega 2560</b><span>Motor control and sensor bridge</span></div>
+<p>PWM and digital I/O</p>
+<div><b>Drive and sensors</b><span>BTS7960 motor drivers, wheel encoders, ultrasonic, IR and cliff sensors, emergency stop</span></div>
+</figure>
+</article>
+<div class="others">
+<article><h3>CanSat avionics and telemetry</h3><p>Electrical team lead for two International CanSat Competition payloads: custom PCBs, flight power, sensors and live 1 Hz radio telemetry. The team placed 7th of 34 finalists in 2025 and 11th worldwide in 2024.</p><p><a href="https://github.com/prince4331/cansat-nrf24-link-test">Radio link test code</a></p></article>
+<article><h3>Thermal Nexus</h3><p>An AI-assisted wireless temperature monitoring system for cold-chain logistics, designed, prototyped and validated by our team for the inaugural IEEE HART HardwAIre Challenge.</p><p><a href="assets/certificates/ieee-hardwaire-challenge-2026.pdf">Certificate (PDF)</a></p></article>
+<article><h3>IoT smart door lock</h3><p>An ESP32 lock controller with an ESP32-CAM companion, MQTT messaging, motion and forced-entry alerts, and an authenticated web dashboard.</p><p><a href="https://github.com/prince4331/smart-door-lock">Code on GitHub</a></p></article>
+<article><h3>Crop health monitor</h3><p>A wireless field node that reports soil moisture, temperature and humidity in real time. It was the basis for my paper on precision agriculture.</p><p><a href="https://github.com/prince4331/arduino-iot-projects">This and other Arduino and ESP builds</a></p></article>
+</div>
+</div></section>
 
-    <!-- Key Highlights Banner -->
-    <section class="py-8 px-6 max-w-6xl mx-auto">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="glass p-5 rounded-xl text-center">
-                <div class="text-3xl font-extrabold text-sky-400">7th & 11th</div>
-                <div class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Global Rank • USA CanSat ('25 & '24)</div>
-            </div>
-            <div class="glass p-5 rounded-xl text-center">
-                <div class="text-3xl font-extrabold text-indigo-400">ROS 2</div>
-                <div class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Autonomous Navigation & SLAM</div>
-            </div>
-            <div class="glass p-5 rounded-xl text-center">
-                <div class="text-3xl font-extrabold text-purple-400">3+</div>
-                <div class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Conference & Journal Papers</div>
-            </div>
-            <div class="glass p-5 rounded-xl text-center">
-                <div class="text-3xl font-extrabold text-emerald-400">ARIoT</div>
-                <div class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Co-Founder & CTO</div>
-            </div>
-        </div>
-    </section>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="row"><div class="when">2026 to present</div><div><h3>Co-founder and CTO, ARIoT Technologies</h3><p>I lead system architecture and R&amp;D for a commercial floor-cleaning robot, including its ESP32 motor control and a custom 24 V LiFePO4 battery pack, along with the company's other IoT hardware. Finalist in Gigalogy Technopreneurship Batch 2 (<a href="assets/certificates/gigalogy-technopreneurship-2026.jpg">certificate</a>).</p></div></div>
+<div class="row"><div class="when">2023 to 2025</div><div><h3>Electrical Team Lead, UIU CanSat Team</h3><p>I led the electrical, avionics and power subsystems through two competition finals in Virginia, USA, and ran embedded and PCB design workshops for junior students.</p></div></div>
+<div class="row"><div class="when">2023 to 2026</div><div><h3>Secretary, UIU Robotics Club</h3><p>I ran hands-on microcontroller and robotics workshops for undergraduates, and mentored teams at the UIU CSE Project Show in 2024.</p></div></div>
+<div class="row"><div class="when">Expected 2027</div><div><h3>B.Sc. in Electrical and Electronic Engineering</h3><p>United International University, Dhaka, Bangladesh.</p></div></div>
+</div></section>
 
-    <!-- Flagship Projects -->
-    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
-        <h2 class="text-3xl font-bold text-white mb-2">🚀 Flagship Engineering Projects</h2>
-        <p class="text-slate-400 mb-10">Hardware-software systems built from schematic design to autonomous deployment.</p>
+<section id="research"><div class="wrap">
+<h2>Research</h2>
+<p style="margin:0 0 1.75rem">My interests are SLAM, localization and navigation for service robots, and embedded sensing over wireless networks.</p>
+<ol>
+<li>M. Shamsuzzaman, “Real-time crop health monitoring and disease diagnosis using wireless sensor network in precision agriculture,” <i>Global Scientific Journals</i>, vol. 11, no. 2, Feb. 2023.</li>
+<li>M. A. Khan, M. Shamsuzzaman, F. Labib, S. Islam, M. A. Al-Saad and M. Mashira, “Bangladesh’s Sustainable Water Production Solutions: An Analysis of Different Methods,” IEEE Computer Society Bangladesh Chapter Summer Symposium, 2023, pp. 92–93.</li>
+<li>M. A. Khan and M. Shamsuzzaman, “Bangladesh’s Potential Biomass Energy Resources: A Study to Meet the Nation’s Power Demand,” 1st National Research Project Contest, BUP Research Society, 2022.</li>
+</ol>
+</div></section>
 
-        <div class="grid md:grid-cols-2 gap-6">
-            <!-- Project 1 -->
-            <div class="glass p-7 rounded-2xl hover:border-sky-500/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-3 py-1 text-xs font-semibold bg-sky-500/10 text-sky-400 rounded-full mono">Autonomous Robotics • Capstone Honors</span>
-                        <i class="fas fa-robot text-2xl text-slate-500"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Autonomous Floor Cleaning Robot (AMR)</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Engineered an industry-grade autonomous robot utilizing <strong>ROS 2</strong>, <strong>LiDAR SLAM</strong>, <strong>RK3588 AI SoC</strong>, Raspberry Pi 4, and <strong>STM32</strong> motor controllers. Designed a custom 24V LiFePO4 battery pack and power distribution architecture. Awarded Top Capstone Project Honors.
-                    </p>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-800 text-xs mono text-slate-400">
-                    <span>#ROS2</span><span>#STM32</span><span>#RK3588</span><span>#LiDAR</span><span>#24V-LiFePO4</span>
-                </div>
-            </div>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="row"><div class="when">Robotics</div><div>ROS 2, Nav2, LiDAR SLAM, odometry and TF, sensor fusion, PID control</div></div>
+<div class="row"><div class="when">Embedded</div><div>ESP32, ESP8266, Arduino, Teensy 4.1, Raspberry Pi, STM32 (coursework); UART, I2C, SPI, PWM</div></div>
+<div class="row"><div class="when">Hardware</div><div>PCB design, LiFePO4 battery packs and BMS, Proteus, 3D printing</div></div>
+<div class="row"><div class="when">Wireless and IoT</div><div>MQTT, XBee, LoRa, wireless sensor networks</div></div>
+<div class="row"><div class="when">Software</div><div>C, C++, Python, MATLAB, Bash, Linux, Git</div></div>
+</div></section>
+</main>
 
-            <!-- Project 2 -->
-            <div class="glass p-7 rounded-2xl hover:border-sky-500/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-3 py-1 text-xs font-semibold bg-indigo-500/10 text-indigo-400 rounded-full mono">Aerospace Avionics</span>
-                        <a href="https://github.com/prince4331/arduino-cansat-telemetry" target="_blank" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">CanSat Avionics & Telemetry System</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Served as Electrical Team Lead for UIU CanSat teams. Directed embedded hardware design, multi-sensor atmospheric fusion, long-range RF telemetry, and flight power distribution for the International CanSat Competition in Virginia, USA.
-                    </p>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-800 text-xs mono text-slate-400">
-                    <span>#Avionics</span><span>#Telemetry</span><span>#Embedded-C</span><span>#PCB-Design</span><span>#Sensor-Fusion</span>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="glass p-7 rounded-2xl hover:border-sky-500/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-3 py-1 text-xs font-semibold bg-emerald-500/10 text-emerald-400 rounded-full mono">Commercial IoT • ARIoT Technologies</span>
-                        <a href="https://github.com/prince4331/Ariot-gas-detector" target="_blank" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Smart Kitchen Gas Detection Hardware</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Developing a commercial-grade IoT gas leak detection product featuring real-time cloud telemetry, mobile app alerts, automated valve shutoff support, and custom PCB enclosure design for household safety.
-                    </p>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-800 text-xs mono text-slate-400">
-                    <span>#ESP32</span><span>#IoT-Cloud</span><span>#Smart-Safety</span><span>#Hardware-Product</span>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="glass p-7 rounded-2xl hover:border-sky-500/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="px-3 py-1 text-xs font-semibold bg-purple-500/10 text-purple-400 rounded-full mono">Smart Agriculture & Security</span>
-                        <a href="https://github.com/prince4331/arduino-crop-health-monitor" target="_blank" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Precision Agriculture & Smart Access Nodes</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Built multi-sensor IoT crop health monitoring stations, ESP32-CAM wireless surveillance rovers, and RFID/biometric smart door lock systems with embedded web servers.
-                    </p>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-800 text-xs mono text-slate-400">
-                    <span>#Precision-Ag</span><span>#ESP32-CAM</span><span>#RFID</span><span>#Embedded-Systems</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Achievements & Research -->
-    <section id="achievements" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800/80">
-        <div class="grid md:grid-cols-2 gap-12">
-            <div>
-                <h2 class="text-2xl font-bold text-white mb-6">🏆 Global Competitions & Leadership</h2>
-                <div class="space-y-6">
-                    <div class="border-l-2 border-sky-500 pl-4">
-                        <span class="text-xs mono text-sky-400">June 2025 & June 2024 • Virginia, USA</span>
-                        <h3 class="text-lg font-bold text-white">International CanSat Competition</h3>
-                        <p class="text-slate-400 text-sm mt-1">Secured <strong>7th Place Globally (2025, Team Ascend)</strong> and <strong>11th Place Globally (2024, Team Astro)</strong> as Electrical Team Lead representing United International University.</p>
-                    </div>
-                    <div class="border-l-2 border-indigo-500 pl-4">
-                        <span class="text-xs mono text-indigo-400">Research & Industry Leadership</span>
-                        <h3 class="text-lg font-bold text-white">Co-Founder & CTO @ ARIoT Technologies & Research Assistant</h3>
-                        <p class="text-slate-400 text-sm mt-1">Leading R&D for autonomous ground vehicles and commercial IoT devices while conducting academic research on autonomous robotics at UIU.</p>
-                    </div>
-                    <div class="border-l-2 border-purple-500 pl-4">
-                        <span class="text-xs mono text-purple-400">Robotics Leadership & Mentorship</span>
-                        <h3 class="text-lg font-bold text-white">Secretary — UIU Robotics Club</h3>
-                        <p class="text-slate-400 text-sm mt-1">Conducted hands-on technical workshops, mentored student robotics teams, and served as Technical Mentor for UIU CSE Project Show.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <h2 class="text-2xl font-bold text-white mb-6">📄 Academic Research & Education</h2>
-                <div class="space-y-6">
-                    <div class="glass p-5 rounded-xl">
-                        <span class="text-xs mono text-emerald-400">Publications</span>
-                        <h3 class="text-base font-bold text-white mt-1">Published & Presented Research</h3>
-                        <ul class="text-slate-400 text-xs space-y-2 mt-2 list-disc list-inside leading-relaxed">
-                            <li><strong>GSJ Journal (2023):</strong> <em>"Real-time crop health monitoring and disease diagnosis using wireless sensor network in precision agriculture"</em> (ISSN 2320-9186)</li>
-                            <li><strong>BUP 1st National Research Contest (2022):</strong> <em>"Bangladesh's Potential Biomass Energy Resources: A Study to Meet the Nation's Power Demand"</em></li>
-                            <li><strong>Conferences:</strong> IEEE ICDRET Renewable Energy Conference (2021) & BUP National Research Contest 2.0 (2023)</li>
-                        </ul>
-                    </div>
-                    <div class="glass p-5 rounded-xl">
-                        <span class="text-xs mono text-sky-400">Education</span>
-                        <h3 class="text-base font-bold text-white mt-1">B.Sc. in Electrical and Electronic Engineering (EEE)</h3>
-                        <p class="text-slate-400 text-sm mt-1">United International University (UIU), Dhaka, Bangladesh</p>
-                        <p class="text-xs text-slate-500 mt-2">Top Capstone Project Honors • Undergraduate Research Assistant</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    
-    <!-- Certifications, Mentorship & National Contests -->
-    <section class="py-16 px-6 max-w-6xl mx-auto border-t border-slate-800/80">
-        <h2 class="text-2xl font-bold text-white mb-2">🎖️ Mentorship, Credentials & National Robotics</h2>
-        <p class="text-slate-400 text-sm mb-8">Verified technical certifications, academic mentorship, and national robotics competitions.</p>
-        <div class="grid md:grid-cols-3 gap-6 text-sm">
-            <div class="glass p-6 rounded-xl">
-                <div class="text-sky-400 font-bold mono mb-3"><i class="fas fa-chalkboard-teacher mr-2"></i>Mentorship & Industry Exposure</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>Project Mentor:</strong> UIU CSE Project Show (Summer 2024)</li>
-                    <li>• <strong>One-Day Intern:</strong> Japan Job Fair 2023 (METI Japan & Venturas Ltd.)</li>
-                    <li>• <strong>Symposium Recognition:</strong> BEAR Summit & National Semiconductor Symposium 2025 (ICT Division)</li>
-                </ul>
-            </div>
-            <div class="glass p-6 rounded-xl">
-                <div class="text-indigo-400 font-bold mono mb-3"><i class="fas fa-flag-checkered mr-2"></i>National Robotics Arenas</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>BUET EEE Day 2024 (RoboVerse):</strong> Line Following Robot (Team Phoenix)</li>
-                    <li>• <strong>BRACU Traction Omni-Verse:</strong> Line Hunter Autonomous Segment</li>
-                    <li>• <strong>UIU Innobotics:</strong> Hardware Prototype Project Show</li>
-                </ul>
-            </div>
-            <div class="glass p-6 rounded-xl">
-                <div class="text-emerald-400 font-bold mono mb-3"><i class="fas fa-certificate mr-2"></i>Verified Technical Credentials</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>University of Michigan (Coursera):</strong> Programming for Everybody (Python)</li>
-                    <li>• <strong>Cisco Networking Academy:</strong> Introduction to IoT & Cybersecurity</li>
-                    <li>• <strong>Meta Developers Circle:</strong> SparkAR Creators' Day (Augmented Reality)</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    
-    <!-- Certifications, Mentorship & National Contests -->
-    <section id="credentials" class="py-16 px-6 max-w-6xl mx-auto border-t border-slate-800/80">
-        <h2 class="text-2xl font-bold text-white mb-2">🎖️ Mentorship, Credentials & National Robotics</h2>
-        <p class="text-slate-400 text-sm mb-8">Verified technical certifications, academic mentorship, and national robotics competitions.</p>
-        <div class="grid md:grid-cols-3 gap-6 text-sm mb-8">
-            <div class="glass p-6 rounded-xl">
-                <div class="text-sky-400 font-bold mono mb-3"><i class="fas fa-chalkboard-teacher mr-2"></i>Mentorship & Industry</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>Project Mentor:</strong> UIU CSE Project Show (Summer 2024)</li>
-                    <li>• <strong>One-Day Intern:</strong> Japan Job Fair 2023 (METI Japan & Venturas Ltd.)</li>
-                    <li>• <strong>Symposium Recognition:</strong> BEAR Summit & National Semiconductor Symposium 2025 (ICT Division)</li>
-                    <li>• <strong>Volunteer & Ambassador:</strong> UIU CSE Project Show ('22), English Olympiad, UNICEF Campaign</li>
-                </ul>
-            </div>
-            <div class="glass p-6 rounded-xl">
-                <div class="text-indigo-400 font-bold mono mb-3"><i class="fas fa-flag-checkered mr-2"></i>National Robotics Arenas</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>BUET EEE Day 2024 (RoboVerse):</strong> Line Following Robot (Team Phoenix)</li>
-                    <li>• <strong>BRACU Traction Omni-Verse:</strong> Line Hunter Autonomous Segment</li>
-                    <li>• <strong>UIU Innobotics:</strong> Hardware Prototype Project Show</li>
-                </ul>
-            </div>
-            <div class="glass p-6 rounded-xl">
-                <div class="text-emerald-400 font-bold mono mb-3"><i class="fas fa-certificate mr-2"></i>Verified Certifications</div>
-                <ul class="space-y-2 text-slate-300 text-xs leading-relaxed">
-                    <li>• <strong>University of Michigan (Coursera):</strong> Programming for Everybody (Python)</li>
-                    <li>• <strong>Cisco Networking Academy:</strong> Introduction to IoT (2020)</li>
-                    <li>• <strong>Cisco Networking Academy:</strong> Introduction to Cybersecurity (2020)</li>
-                    <li>• <strong>IEEE HART (Oct 2026):</strong> HardwAIre Challenge — AI-Assisted Wireless Sensing (<a href="assets/certificates/ieee-hardwaire-challenge-2026.pdf" target="_blank" class="text-sky-400 underline hover:text-sky-300">View Certificate</a>)</li>
-                    <li>• <strong>Gigalogy (Oct 2026):</strong> Technopreneurship Batch 2 — Finalist, 4th Place (<a href="assets/certificates/gigalogy-technopreneurship-2026.jpg" target="_blank" class="text-sky-400 underline hover:text-sky-300">View Certificate</a>)</li>
-                    <li>• <strong>Meta Developers Circle:</strong> SparkAR Creators' Day (2022)</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Expandable Complete 21 Certificate Inventory -->
-        <details class="glass rounded-xl p-5 cursor-pointer group">
-            <summary class="font-semibold text-sky-400 mono text-sm flex justify-between items-center">
-                <span>📜 View Complete Inventory of 23 Verified Certificates & Credentials</span>
-                <span class="text-xs text-slate-400 group-open:rotate-180 transition-transform">▼</span>
-            </summary>
-            <div class="mt-4 pt-4 border-t border-slate-800 grid sm:grid-cols-2 gap-3 text-xs text-slate-300">
-                <div>1. <strong>AAS CanSat Competition 2025</strong> — 7th Globally (Team Ascend, USA)</div>
-                <div>2. <strong>AAS CanSat Competition 2024</strong> — 11th Globally (Team Astro, USA)</div>
-                <div>3. <strong>BEAR Summit & National Semiconductor Symposium 2025</strong> — ICT Division</div>
-                <div>4. <strong>GSJ Research Paper Publication (2023)</strong> — Wireless Sensor Networks in Precision Ag</div>
-                <div>5. <strong>BUP 1st National Research Contest (2022)</strong> — Biomass Energy Paper Presentation</div>
-                <div>6. <strong>BUP National Research Project Contest 2.0 (2023)</strong> — BUP Research Society</div>
-                <div>7. <strong>IEEE ICDRET Renewable Energy Conference (2021)</strong> — IEEE & UIU EEE</div>
-                <div>8. <strong>BUET EEE Day 2024 RoboVerse</strong> — Line Following Robot (Team Phoenix)</div>
-                <div>9. <strong>BRACU Traction Omni-Verse</strong> — Line Hunter Robotics Segment (ROBU)</div>
-                <div>10. <strong>UIU Innobotics Project Show</strong> — Hardware Prototype Showcase</div>
-                <div>11. <strong>UIU CSE Project Show Mentor (Summer 2024)</strong> — Dept. of CSE, UIU</div>
-                <div>12. <strong>Japan Job Fair One-Day Intern (2023)</strong> — METI Japan & Venturas Ltd.</div>
-                <div>13. <strong>Programming for Everybody (Python)</strong> — University of Michigan (Coursera)</div>
-                <div>14. <strong>Cisco Introduction to IoT (2020)</strong> — Cisco Networking Academy</div>
-                <div>15. <strong>Cisco Introduction to Cybersecurity (Global VP Copy)</strong> — Cisco Academy</div>
-                <div>16. <strong>Cisco Introduction to Cybersecurity (Instructor Copy)</strong> — UIU</div>
-                <div>17. <strong>Meta SparkAR Creators' Day (2022)</strong> — Meta Developers Circle Dhaka</div>
-                <div>18. <strong>UIU CSE Project Show Volunteer (Spring 2022)</strong> — Dept. of CSE, UIU</div>
-                <div>19. <strong>English Olympiad Season-3</strong> — Campus Ambassador Leadership Certificate</div>
-                <div>20. <strong>UNICEF World Water Day Campaign (2021)</strong> — UN-Water SDG 6</div>
-                <div>21. <strong>International Virtual Art Summit (2020)</strong> — Campus Ambassador</div>
-                <div>22. <strong>IEEE HART HardwAIre Challenge (Oct 2026)</strong> — AI Wireless Sensing (<a href="assets/certificates/ieee-hardwaire-challenge-2026.pdf" target="_blank" class="text-sky-400 underline">PDF</a>)</div>
-                <div>23. <strong>Gigalogy Technopreneurship Batch 2 (Oct 2026)</strong> — Top Finalist, 4th Place (<a href="assets/certificates/gigalogy-technopreneurship-2026.jpg" target="_blank" class="text-sky-400 underline">Image</a>)</div>
-            </div>
-        </details>
-    </section>
-
-    <!-- Technical Skills -->
-    <section id="skills" class="py-16 px-6 max-w-6xl mx-auto border-t border-slate-800/80">
-        <h2 class="text-2xl font-bold text-white mb-8">🔧 Technical Arsenal</h2>
-        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-            <div class="glass p-5 rounded-xl">
-                <h3 class="font-bold text-sky-400 mb-2 mono">Robotics & AI</h3>
-                <p class="text-slate-300 leading-relaxed">ROS 2, Nav2, LiDAR SLAM, Sensor Fusion, Gazebo, OpenCV</p>
-            </div>
-            <div class="glass p-5 rounded-xl">
-                <h3 class="font-bold text-indigo-400 mb-2 mono">Embedded & SoCs</h3>
-                <p class="text-slate-300 leading-relaxed">STM32, ESP32, Arduino, RK3588 AI SoC, Raspberry Pi 4</p>
-            </div>
-            <div class="glass p-5 rounded-xl">
-                <h3 class="font-bold text-purple-400 mb-2 mono">Hardware & Power</h3>
-                <p class="text-slate-300 leading-relaxed">Custom PCB Design, LiFePO4 Battery Packs, BMS, Power Distribution</p>
-            </div>
-            <div class="glass p-5 rounded-xl">
-                <h3 class="font-bold text-emerald-400 mb-2 mono">Software & Tools</h3>
-                <p class="text-slate-300 leading-relaxed">C/C++, Python, Linux (Ubuntu), Git, Bash, IoT Cloud Backends</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Footer -->
-    <footer id="contact" class="py-16 px-6 border-t border-slate-800 text-center">
-        <div class="max-w-2xl mx-auto">
-            <h2 class="text-2xl font-bold text-white mb-3">Let's Build the Future of Autonomy</h2>
-            <p class="text-slate-400 text-sm mb-6">
-                Open to graduate research opportunities (M.Sc./Ph.D. in Robotics & Autonomous Systems), R&D collaborations, and embedded engineering consulting.
-            </p>
-            <div class="flex justify-center space-x-6 text-xl mb-8">
-                <a href="mailto:princeshamsuzzaman@gmail.com" class="text-slate-400 hover:text-sky-400 transition"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/md-shamsuzzaman-prince/" target="_blank" class="text-slate-400 hover:text-sky-400 transition"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/prince4331" target="_blank" class="text-slate-400 hover:text-sky-400 transition"><i class="fab fa-github"></i></a>
-                <a href="https://ariottech.com" target="_blank" class="text-slate-400 hover:text-sky-400 transition"><i class="fas fa-globe"></i></a>
-            </div>
-            <p class="text-xs text-slate-600 mono">© 2026 MD Shamsuzzaman. Hosted on GitHub Pages (shamsuzzaman.me).</p>
-        </div>
-    </footer>
-
+<footer class="contact" id="contact"><div class="wrap" style="padding-block:3.5rem">
+<h2 style="margin:0">Get in touch</h2>
+<p>I am looking for M.Sc. positions and engineering roles in robotics and embedded systems.</p>
+<div class="links"><a href="mailto:princeshamsuzzaman@gmail.com">princeshamsuzzaman@gmail.com</a><a href="https://www.linkedin.com/in/md-shamsuzzaman-prince/">LinkedIn</a><a href="https://github.com/prince4331">GitHub</a></div>
+</div></footer>
 </body>
 </html>
